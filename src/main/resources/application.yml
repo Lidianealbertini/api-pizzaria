@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/pizzariodankicode?createDatabaseIfNotExist=true
+    username: root
+    password: 1552222
+
+  jpa:
+    show-sql: true
+
+server:
+  error:
+    include-stacktrace: never
